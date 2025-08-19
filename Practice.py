@@ -53,4 +53,11 @@ def getBalance():
     global currentBalance
     print(f"You have {currentBalance}Ghs in your account")
 
+def delBalance():
+    pass
+
+def addBalance():
+    pass
+
+
 main()
